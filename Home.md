@@ -1,1 +1,3 @@
-Welcome to the Begu wiki!
+Welcome to the Wind-up Zeno/Zeno wiki!
+
+[Slash commands](Slash commands)
