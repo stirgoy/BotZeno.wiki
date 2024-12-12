@@ -1,5 +1,5 @@
 ## List of common slash commands  
-This commands have channel restrictions: you only can use it only where bot is allow answer.
+This commands have channel restrictions: you only can use it only where bot is allow answer.  
 If the parameter have * at end means is mandatory.
   
 *  ### /timers
