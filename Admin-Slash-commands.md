@@ -38,7 +38,7 @@ The `msg` parameter admit:
 * ### /a_userinfo `user`  
 > user = mention of a user.  
 Shows server user information:  
-![](https://i.postimg.cc/8zzZJcDP/TABy-Ggf-Rz4.png)
+![](https://i.postimg.cc/vZCDS5fN/TABy-Ggf-Rz4.png)
   
 * ### /a_set_log`channel`  
 > channel = Server text channel.  
