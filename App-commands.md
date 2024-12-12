@@ -1,0 +1,14 @@
+## List of app commands  
+This commands are only for administrative pruposes and or don't overfill slash commands
+  
+*  ### !AppCmd-reset  
+> Bot will insta delete command for close bot and reopen it.  
+
+*  ### !AppCmd-ping  
+> Bot will pong you.  
+
+*  ### !AppCmd-xivln  
+> Runs lodestone news if its stoped because: errors, server down, bugs...  
+
+*  ### !AppCmd-emote  
+> Bot will answer on **same channel** with all emotes that bot have for use it with [/a_sendmsg](https://github.com/stirgoy/Begu/wiki/Admin-Slash-commands#a_sendmsg-title-msg-channel-picture).  
