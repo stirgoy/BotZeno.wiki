@@ -13,7 +13,7 @@ If the parameter have * at end means is mandatory.
 nik* = new nikname.  
 Bot* will try change a member nikname, this depends on bot permissions.  
   
-* ### a_react `message_link`* `emote`*  
+* ### /a_react `message_link`* `emote`*  
 > message_link* = web link of the message where you want bot reaction.  
 emote* = the emote with bot will react  
 Bot will add a emote reaction to a specific message.  
@@ -35,3 +35,11 @@ The `msg` parameter admit:
 >1. Mentions  
 >1. New lines ca be added with `\n`
   
+* ### /a_userinfo   
+  
+* ### /a_set_notices  
+* ### /a_set_updates  
+* ### /a_set_status  
+* ### /a_set_maintenance  
+  
+* ### /a_set_log  
