@@ -11,4 +11,4 @@ This commands are only for administrative pruposes and or don't overfill slash c
 > Runs lodestone news if its stoped because: errors, server down, bugs...  
 
 *  ### !AppCmd-emote  
-> Bot will answer on **same channel** with all emotes that bot have for use it with [/a_sendmsg](https://github.com/stirgoy/Begu/wiki/Admin-Slash-commands#a_sendmsg-title-msg-channel-picture).  
+> Bot will answer on __**same channel**__ with all emotes that bot have for use it with [/a_sendmsg](https://github.com/stirgoy/Begu/wiki/Admin-Slash-commands#a_sendmsg-title-msg-channel-picture).  
