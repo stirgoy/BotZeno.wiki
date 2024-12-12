@@ -6,7 +6,7 @@ If the parameter have * at end means is mandatory.
   
 
 * ### /a_answer  
-> Shows all channels where bot is allowed to answer all members.  
+> Shows all channels where bot is allowed to answer to all members.  
 
 * ### /a_nikname `name`* `nik`*  
 > name = mention of the member you want change nikname  
