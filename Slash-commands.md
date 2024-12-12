@@ -50,6 +50,8 @@ Bot will post last maintenance posts from Lodestone News
   
 * ### /ffmaintenancenow
 > Bot will post current maintenance game sheudles.  
-Only can work if game is on maintenance.
+Only can work if game is on maintenance.  
+  
+![](https://i.postimg.cc/13dZCL3P/zenosxD.png)  
 
 [Return](Home)
