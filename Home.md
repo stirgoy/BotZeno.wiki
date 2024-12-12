@@ -1,4 +1,4 @@
-### Welcome to the Wind-up Zeno/Zeno wiki!
+### Welcome to the Wind-up Zeno♥/Zeno♥ wiki!
 
 ![](https://i.postimg.cc/HkYkkbMV/wuzeno.png)
 
