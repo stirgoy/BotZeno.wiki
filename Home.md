@@ -2,7 +2,8 @@
 
 ![](https://i.postimg.cc/HkYkkbMV/wuzeno.png)
 
-I'm working on Kuru! but will still having updates with new things.
+Wind-up Zeno♥ - I'm working on Kuru! but will still learning new things from Zeno♥.  
+Zeno♥ - I'm on Lulure's classroom and im the tester.
 
 ### **Content**
 - [Common Slash commands](Slash-commands)  
