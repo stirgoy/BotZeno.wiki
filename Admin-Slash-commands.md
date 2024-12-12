@@ -31,7 +31,7 @@ Before talk bot will wait 4 seconds for show: bot is typing...
 The `msg` parameter admit:  
 >1. Discord nateve emotes  
 >1. Bot emotes [How get](https://github.com/stirgoy/Begu/wiki/App-commands#appcmd-emote)  
->1. Timestamps  
+>1. [Timestamps](https://github.com/stirgoy/BotZeno/wiki/Slash-commands#timestamp-time)  
 >1. Mentions  
 >1. New lines ca be added with `\n`
   
