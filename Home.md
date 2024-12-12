@@ -1,5 +1,8 @@
-Welcome to the Wind-up Zeno/Zeno wiki!
-Bot is working but will still having updates with new things.
+### Welcome to the Wind-up Zeno/Zeno wiki!
+
+![](https://i.postimg.cc/HkYkkbMV/wuzeno.png)
+
+I'm working on Kuru! but will still having updates with new things.
 
 ### **Content**
 - [Common Slash commands](Slash-commands)  
