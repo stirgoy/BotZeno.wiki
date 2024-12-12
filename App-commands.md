@@ -12,3 +12,8 @@ This commands are only for administrative pruposes and or don't overfill slash c
 
 *  ### !AppCmd-emote  
 > Bot will answer on __**same channel**__ with all emotes that bot have for use it with [/a_sendmsg](https://github.com/stirgoy/Begu/wiki/Admin-Slash-commands#a_sendmsg-title-msg-channel-picture).  
+  
+* ### !del-X  
+> Where X its a number.  
+**__DELETES PERMANENTLY__** X messages on same channel you send this command,  
+the command message didn't count.
