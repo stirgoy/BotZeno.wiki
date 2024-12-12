@@ -30,7 +30,7 @@ When you uses giving no channel bot will show the message only to you, so you ca
 Before talk bot will wait 4 seconds for show: bot is typing...  
 The `msg` parameter admit:  
 >1. Discord nateve emotes  
->1. Bot emotes  
+>1. Bot emotes [How get](https://github.com/stirgoy/Begu/wiki/App-commands#appcmd-emote)  
 >1. Timestamps  
 >1. Mentions  
 >1. New lines ca be added with `\n`
