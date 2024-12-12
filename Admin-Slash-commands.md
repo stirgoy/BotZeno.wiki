@@ -40,6 +40,10 @@ The `msg` parameter admit:
 * ### /a_set_notices  
 * ### /a_set_updates  
 * ### /a_set_status  
-* ### /a_set_maintenance  
+* ### /a_set_maintenance `channel`  
+> channel = Server text channel.  
+Sets channel for lodestone news.  
   
-* ### /a_set_log  
+* ### /a_set_log`channel`  
+> channel = Server text channel.  
+Sets zenos log channel.  
