@@ -16,4 +16,6 @@ This commands are only for administrative pruposes and or don't overfill slash c
 * ### !del-X  
 > Where X its a number.  
 **__DELETES PERMANENTLY__** X messages on same channel you send this command,  
-the command message didn't count.
+the command message didn't count.  
+  
+![](https://i.postimg.cc/vHScd8Y6/t-E1cr-TL23-R.png)
