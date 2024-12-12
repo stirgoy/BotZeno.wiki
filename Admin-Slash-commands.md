@@ -40,13 +40,16 @@ The `msg` parameter admit:
 Shows server user information:  
 ![](https://i.postimg.cc/8zzZJcDP/TABy-Ggf-Rz4.png)
   
-* ### /a_set_notices  
-* ### /a_set_updates  
-* ### /a_set_status  
-* ### /a_set_maintenance `channel`  
-> channel = Server text channel.  
-Sets channel for lodestone news.  
-  
 * ### /a_set_log`channel`  
 > channel = Server text channel.  
 Sets zenos log channel.  
+  
+> ## Lodestone News
+> * ### /a_set_topics `channel` 
+> * ### /a_set_notices `channel`  
+> * ### /a_set_updates `channel`  
+> * ### /a_set_status `channel`  
+> * ### /a_set_maintenance `channel`  
+> channel = Server text channel.  
+Sets channel for lodestone news.  
+Maintenance channel handle news and current maintenances.
