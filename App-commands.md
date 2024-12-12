@@ -1,5 +1,8 @@
 ## List of app commands  
-This commands are only for administrative pruposes and or don't overfill slash commands
+This commands are only for administrative pruposes and or don't overfill slash commands  
+All will be loged on the nex format:  
+`@User used mass delete X times on ⁠#Channel`  
+`@User used !AppCmd-play on ⁠⁠#Channel`
   
 *  ### !AppCmd-reset  
 > Bot will insta delete command for close bot and reopen it.  
