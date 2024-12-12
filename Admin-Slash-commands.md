@@ -35,7 +35,10 @@ The `msg` parameter admit:
 >1. Mentions  
 >1. New lines ca be added with `\n`
   
-* ### /a_userinfo   
+* ### /a_userinfo `user`  
+> user = mention of a user.  
+Shows server user information:  
+![](https://i.postimg.cc/8zzZJcDP/TABy-Ggf-Rz4.png)
   
 * ### /a_set_notices  
 * ### /a_set_updates  
