@@ -48,3 +48,6 @@ Sets zenos log channel.
 > * ### /a_set_ffnews `channel` 
 > channel = Server text channel.  
 Sets channel for lodestone news.  
+  
+* ### /a_show_stored  
+> shows stored data of bot.  
