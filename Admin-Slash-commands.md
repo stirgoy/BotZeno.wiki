@@ -44,7 +44,6 @@ Shows server user information:
 > channel = Server text channel.  
 Sets zenos log channel.  
   
-> ## Lodestone News
 > * ### /a_set_ffnews `channel` 
 > channel = Server text channel.  
 Sets channel for lodestone news.  
