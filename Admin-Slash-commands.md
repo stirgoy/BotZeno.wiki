@@ -43,8 +43,8 @@ Shows server user information:
 * ### /a_set_log`channel`  
 > channel = Server text channel.  
 Sets zenos log channel.  
-  
-> * ### /a_set_ffnews `channel` 
+    
+* ### /a_set_ffnews `channel` 
 > channel = Server text channel.  
 Sets channel for lodestone news.  
   
