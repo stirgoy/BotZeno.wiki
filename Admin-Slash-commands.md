@@ -45,11 +45,6 @@ Shows server user information:
 Sets zenos log channel.  
   
 > ## Lodestone News
-> * ### /a_set_topics `channel` 
-> * ### /a_set_notices `channel`  
-> * ### /a_set_updates `channel`  
-> * ### /a_set_status `channel`  
-> * ### /a_set_maintenance `channel`  
+> * ### /a_set_ffnews `channel` 
 > channel = Server text channel.  
 Sets channel for lodestone news.  
-Maintenance channel handle news and current maintenances.
