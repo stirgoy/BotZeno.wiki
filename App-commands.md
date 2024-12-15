@@ -31,3 +31,5 @@ Bot set own status to: Playing X
 the command message didn't count.  
   
 ![](https://i.postimg.cc/vHScd8Y6/t-E1cr-TL23-R.png)
+ 
+[Return](Home)
