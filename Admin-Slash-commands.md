@@ -50,3 +50,5 @@ Sets channel for lodestone news.
   
 * ### /a_show_stored  
 > shows stored data of bot.  
+ 
+[Return](Home)
