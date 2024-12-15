@@ -1,6 +1,6 @@
 ## List of app commands  
-This commands are only for administrative pruposes and or don't overfill slash commands  
-All will be loged on the nex format:  
+This commands are only for administrative pruposes and for don't overfill slash commands  
+Some will be loged on the nex format:  
 `@User used mass delete X times on ⁠#Channel`  
 `@User used !AppCmd-play on ⁠⁠#Channel`
   
