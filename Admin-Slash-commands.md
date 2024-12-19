@@ -20,11 +20,12 @@ Bot will add a emote reaction to a specific message.
 For get the web link you can right click on the message and select copy message link.  
 Only are able discord native emotes.  
 
-* ### /a_sendmsg `title*` `msg`* `channel` `picture`  
+* ### /a_sendmsg `title*` `msg`* `channel` `picture` `mention`  
 > title* = the title of message.  
 msg* = message to send.  
 channel = text channel from server.  
 picture = HTML link to any picture.  
+mention = true/false bot will add FFXIV role mentions on footer also will use server picture  
 Bot will send an embed message to a specific channel.  
 When you uses giving no channel bot will show the message only to you, so you can do your tests.  
 Before talk bot will wait 4 seconds for show: bot is typing...  
