@@ -51,5 +51,10 @@ Sets channel for lodestone news.
   
 * ### /a_show_stored  
 > shows stored data of bot.  
- 
+  
+* ### /a_log `logname`  
+> Shows log names or full log stored on bot.  
+If you uses with no `logname` bot will show all logs stored.
+If you uses `logname` bot will open that log and show to you.
+  
 [Return](Home)
