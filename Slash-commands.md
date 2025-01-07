@@ -15,6 +15,9 @@ _For use on your messages copy and paste `<t:0000000000:R>`_
 ![](https://i.postimg.cc/SNQTGHSK/timestamp.png)   
 This messages are always ephemeral.
   
+*  ### /cacpot
+> Bot will add or remove you from cacpot notice list.  
+If you are on this list bot will send you a DM when you can go redem cacpot.  
 
 * ### /searchmount `mount`*  
 > mount = mount name to search.  
