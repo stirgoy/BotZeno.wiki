@@ -34,7 +34,8 @@ The `msg` parameter admit:
 >1. Bot emotes [How get](https://github.com/stirgoy/Begu/wiki/App-commands#appcmd-emote)  
 >1. [Timestamps](https://github.com/stirgoy/BotZeno/wiki/Slash-commands#timestamp-time)  
 >1. Mentions  
->1. New lines ca be added with `\n`
+>1. New lines ca be added with `\n`  
+[Little guide](a_sendmsg-guide#a_sendmsg-guide)  
   
 * ### /a_userinfo `user`  
 > user = mention of a user.  
